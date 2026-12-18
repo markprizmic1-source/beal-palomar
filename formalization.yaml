@@ -26,7 +26,7 @@ project:
 
 classification:
   arxiv: [math.NT]
-  msc2020: [11D41, 11D61, 11G05]
+  msc2020: [11D41, 11D61]
 
 sources:
   - title: "Beal's conjecture and primes of order three"
