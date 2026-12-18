@@ -1,10 +1,14 @@
-import OAI.NumberTheory.Beal.Klein.HeightExclusion
-import OAI.NumberTheory.Beal.Klein.Physical
-import OAI.NumberTheory.Beal.Klein.Geometry
-import OAI.NumberTheory.Beal.Klein.Initial
-import OAI.NumberTheory.Beal.Klein.Sieve
-import OAI.NumberTheory.Beal.Klein.Conclude
-import OAI.NumberTheory.Beal.Klein.Verify
+module
+
+public import OAI.NumberTheory.Beal.Klein.HeightExclusion
+public import OAI.NumberTheory.Beal.Klein.Physical
+public import OAI.NumberTheory.Beal.Klein.Geometry
+public import OAI.NumberTheory.Beal.Klein.Initial
+public import OAI.NumberTheory.Beal.Klein.Sieve
+public import OAI.NumberTheory.Beal.Klein.Conclude
+public import OAI.NumberTheory.Beal.Klein.Verify
+
+@[expose] public section
 
 /-!
 # (3,4,7) after the height bound

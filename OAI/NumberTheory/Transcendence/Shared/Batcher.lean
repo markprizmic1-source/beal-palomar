@@ -7,6 +7,7 @@ public import Mathlib.Data.Nat.Basic
 public import Mathlib.Order.BooleanAlgebra.Basic
 public import Mathlib.Algebra.BigOperators.Intervals
 public import Mathlib.Data.Nat.Bitwise
+public import Batteries.Data.Nat.Bitwise.Lemmas
 
 /-!
 # Bitonic sorting

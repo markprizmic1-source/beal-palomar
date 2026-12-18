@@ -231,7 +231,7 @@ public lemma exists_gain_gt (g : Angle) (D : Band) {t b : ℝ} (ht : 0 ≤ t)
     have := D.pos
     have := D.hi_pos
     unfold f
-    fun_prop (disch := simp; positivity)
+    fun_prop (disch := first | (simp; positivity) | (simp only [mul_zero, sub_zero, add_zero]; positivity) | positivity)
   have h0 : f 0 = D.len * t := by simp [f, Band.len, div_div_div_cancel_right₀ (show (2:ℝ) ≠ 0 by norm_num)]
   obtain ⟨d,hd,h⟩ := ((eventually_small g D).and
     (hf.continuousWithinAt.eventually (lt_mem_nhds (hb.trans_eq h0.symm)))).exists

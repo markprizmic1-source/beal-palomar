@@ -1,6 +1,7 @@
 module
 
 public import OAI.NumberTheory.Beal.Cone.Sector
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
 import OAI.NumberTheory.Transcendence.Tensor.Flat.Geometry
 
 /-!
@@ -147,7 +148,7 @@ lemma integral_abs_sub (u : ℝ) :
   simpa [temp, sub_eq_add_neg, add_comm, Fin.sum_univ_two] using e
 
 private lemma normDeriv (u : ℝ) : HasDerivAt (fun x => √(1+x^2)) (u / √(1+u^2)) u := by
-    convert (((hasDerivAt_id' u).fun_pow 2).const_add 1).sqrt (by positivity) using 1
+    convert HasDerivAt.sqrt (((hasDerivAt_id' u).fun_pow 2).const_add 1) (by positivity) using 1
     norm_num
     field_simp
 

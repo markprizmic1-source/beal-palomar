@@ -1,4 +1,8 @@
-import OAI.NumberTheory.Beal.SmallSignatures
+module
+
+public import OAI.NumberTheory.Beal.SmallSignatures
+
+@[expose] public section
 
 set_option autoImplicit false
 namespace OAI.NumberTheory.Beal

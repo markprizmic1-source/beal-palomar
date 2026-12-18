@@ -1,0 +1,84 @@
+version: v0.4
+
+project:
+  name: "Beal's conjecture (port of the OpenAI Lean formalization to Lean v4.35.0)"
+  description: >-
+    A Lean 4 / Mathlib proof of Beal's conjecture in its gcd form: if A, B, C are
+    positive natural numbers and x, y, z are natural numbers greater than 2 with
+    A^x + B^y = C^z, then gcd(A, B, C) > 1. The statement
+    (BealConjecture.beal_conjecture) is copied from Google DeepMind's Formal
+    Conjectures repository. This repository is a port of the formalization that
+    OpenAI published at github.com/openai/math, commit
+    d8a83e95f2784780115951f4e26343f0de305676 (directory lean/), which was produced
+    by an internal OpenAI AI system. The substantive formalization is OpenAI's work.
+    Mark Prizmic is listed as author and responsible maintainer as the human
+    responsible for this ported version only; he did not write the original proof.
+    The port, carried out with AI assistance (Anthropic's Claude), copies the
+    924-file import closure of the theorem, moves it from Lean v4.34.1 / Mathlib
+    d13f23b7 to Lean v4.35.0 / Mathlib 56a00585, adds Lean module headers to seven
+    files, and makes small proof repairs (renamed or relocated Mathlib lemmas,
+    explicit imports required by the module system, and the new IsMulFG-based
+    definition of Submonoid.FG). No mathematical content was changed. The
+    theorem depends only on propext, Classical.choice and Quot.sound.
+  authors: ["Mark Prizmic"]
+  responsible_maintainers: ["Mark Prizmic"]
+  license: Apache-2.0
+
+classification:
+  arxiv: [math.NT]
+  msc2020: [11D41, 11D61, 11G05]
+
+sources:
+  - title: "Beal's conjecture and primes of order three"
+    authors: ["OpenAI"]
+    id: https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/preprints
+    type: paper
+    relationship: other
+    note: >-
+      Companion manuscript (December 14, 2026; unrefereed) released with the
+      original formalization. OpenAI's documentation states that the Lean proof
+      uses a different argument from the paper, so this source is context for
+      the claim rather than the text being formalized. Endorsement: the submitter
+      reports that OpenAI approved this registration by email.
+    author_endorsement: other
+  - title: "Beal's conjecture (statement as formalized in Google DeepMind Formal Conjectures)"
+    id: https://github.com/google-deepmind/formal-conjectures/blob/9ffa7bd5a460631db90ce965bf3121f3d66d31fb/FormalConjectures/Wikipedia/BealConjecture.lean
+    type: other
+    relationship: formalizes
+    note: >-
+      The Challenge statement is the Formal Conjectures statement of Beal's
+      conjecture (gcd form), as copied by OpenAI at commit 9ffa7bd.
+    contributors:
+      - name: "Andrew Beal"
+        role: "problem-proposer (1993)"
+
+related_formalizations:
+  - id: https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/lean
+    relationship: adapts
+    note: >-
+      This repository ports OpenAI's formalization (lean/OAI/NumberTheory/Beal/GCD.lean,
+      comparator config lean/ComparatorChallenges/Beal.json) to a newer Lean and
+      Mathlib. It is not an independent reimplementation. The first commit of this
+      repository is an unmodified copy of the needed files; later commits contain
+      only the porting changes, so the diff can be audited directly. Submitted with
+      the approval of the original formalization's authors.
+
+automation:
+  methods:
+    - method: autonomous
+      tool_setup: "Internal OpenAI AI system (unnamed by OpenAI)"
+      notes: "Produced the original formalization in openai/math."
+    - method: agent
+      tool_setup: "Anthropic Claude (AI-assisted port)"
+      notes: >-
+        Performed the toolchain port and proof repairs under the direction of
+        Mark Prizmic.
+
+review:
+  status: unchecked
+  notes: >-
+    No human mathematical review of the proof has been carried out for this
+    port. Andrew Sutherland reported a mechanical verification of the original
+    OpenAI formalization at commit d8a83e95 (Comparator, standard axioms,
+    several kernels): https://math.mit.edu/~drew/beal/. The ported build was
+    checked locally with lake build and #print axioms.

@@ -1,4 +1,5 @@
 module
+public import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 public import OAI.NumberTheory.Beal.Pair.FifthBase
 import Mathlib.NumberTheory.NumberField.Cyclotomic.PID
 import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem

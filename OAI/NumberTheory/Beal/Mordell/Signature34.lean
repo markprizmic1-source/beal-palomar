@@ -1,12 +1,16 @@
-import OAI.NumberTheory.Beal.ReducedPowers
-import OAI.NumberTheory.Beal.Cyclic.DegreeSix
-import OAI.NumberTheory.Beal.Cyclic.DegreeTwelve
-import OAI.NumberTheory.Beal.Cyclic.RationalBounds
-import OAI.NumberTheory.Beal.Klein.HeightExclusion
-import OAI.NumberTheory.Beal.Mordell.Descent
-import OAI.NumberTheory.Beal.Mordell.Certificate
-import Mathlib.Analysis.Complex.ExponentialBounds
-import Mathlib.Tactic.Linarith
+module
+
+public import OAI.NumberTheory.Beal.ReducedPowers
+public import OAI.NumberTheory.Beal.Cyclic.DegreeSix
+public import OAI.NumberTheory.Beal.Cyclic.DegreeTwelve
+public import OAI.NumberTheory.Beal.Cyclic.RationalBounds
+public import OAI.NumberTheory.Beal.Klein.HeightExclusion
+public import OAI.NumberTheory.Beal.Mordell.Descent
+public import OAI.NumberTheory.Beal.Mordell.Certificate
+public import Mathlib.Analysis.Complex.ExponentialBounds
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 set_option autoImplicit false
 

@@ -76,7 +76,7 @@ theorem rem_lt (a b : Eisenstein) (hb : b ≠ 0) :
 
 instance : EuclideanDomain Eisenstein where
   quotient := quo
-  quotient_zero _ := by simp [quo]; rfl
+  quotient_zero _ := by simp [quo] <;> rfl
   remainder a b := a - b * quo a b
   quotient_mul_add_remainder_eq _ _ := by abel
   r a b := a.norm.toNat < b.norm.toNat

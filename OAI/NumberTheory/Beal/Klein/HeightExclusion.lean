@@ -1,4 +1,8 @@
-import Mathlib.Data.Int.GCD
+module
+
+public import Mathlib.Data.Int.GCD
+
+@[expose] public section
 
 namespace OAI.NumberTheory.Beal.Klein
 

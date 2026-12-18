@@ -3,18 +3,22 @@ This formalization uses Lean and the work of the mathlib Community,
 “The Lean Mathematical Library” (CPP 2020), https://doi.org/10.1145/3372885.3373824.
 The original computations used Python, NumPy and SymPy. Lean checks the finite computations here.
 -/
-import OAI.NumberTheory.Beal.Signatures
-import OAI.NumberTheory.Beal.SpectralBound.Inequality
-import OAI.NumberTheory.Beal.Cyclic.LocalEstimate
-import OAI.NumberTheory.Beal.Cyclic.Bridge
-import OAI.NumberTheory.Beal.Cyclic.DegreeSixBound
-import OAI.NumberTheory.Beal.Cyclic.DegreeTwelveEstimate
-import OAI.NumberTheory.Beal.Cyclic.Rational
-import OAI.NumberTheory.Beal.Pair
-import OAI.NumberTheory.Beal.TwoCubes.Main
-import OAI.NumberTheory.Beal.Edwards.Main
-import OAI.NumberTheory.Beal.Mordell.Signature34
-import OAI.NumberTheory.Beal.Klein.Signature347
+module
+
+public import OAI.NumberTheory.Beal.Signatures
+public import OAI.NumberTheory.Beal.SpectralBound.Inequality
+public import OAI.NumberTheory.Beal.Cyclic.LocalEstimate
+public import OAI.NumberTheory.Beal.Cyclic.Bridge
+public import OAI.NumberTheory.Beal.Cyclic.DegreeSixBound
+public import OAI.NumberTheory.Beal.Cyclic.DegreeTwelveEstimate
+public import OAI.NumberTheory.Beal.Cyclic.Rational
+public import OAI.NumberTheory.Beal.Pair
+public import OAI.NumberTheory.Beal.TwoCubes.Main
+public import OAI.NumberTheory.Beal.Edwards.Main
+public import OAI.NumberTheory.Beal.Mordell.Signature34
+public import OAI.NumberTheory.Beal.Klein.Signature347
+
+@[expose] public section
 
 /-!
 # Beal's conjecture

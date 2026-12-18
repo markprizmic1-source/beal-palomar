@@ -19,8 +19,12 @@ This file was modified.
 The gcd statement is adapted from Formal Conjectures.
 https://github.com/google-deepmind/formal-conjectures/blob/9ffa7bd5a460631db90ce965bf3121f3d66d31fb/FormalConjectures/Wikipedia/BealConjecture.lean#L28-L40
 -/
-import Mathlib.Algebra.GCDMonoid.Finset
-import OAI.NumberTheory.Beal.Main
+module
+
+public import Mathlib.Algebra.GCDMonoid.Finset
+public import OAI.NumberTheory.Beal.Main
+
+@[expose] public section
 
 /-!
 # Beal's conjecture in terms of the greatest common divisor

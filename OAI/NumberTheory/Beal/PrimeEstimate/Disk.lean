@@ -8,6 +8,7 @@ Authors: Stefan Kebekus
 -/
 module
 
+public import Mathlib.Analysis.Complex.RemovableSingularity
 public import Mathlib.Analysis.Calculus.LogDeriv
 public import Mathlib.Analysis.Complex.BorelCaratheodory
 import Mathlib.Analysis.Complex.HasPrimitives

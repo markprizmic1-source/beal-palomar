@@ -15,7 +15,11 @@ limitations under the License.
 
 This file was modified.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 namespace BealConjecture
 
